@@ -86,5 +86,19 @@
     }
    }
   }
+ },
+ "seasonal": {
+  "thank-you-set": {
+   "id": "4629077509",
+   "name": "Client Thank-You Card Set",
+   "price": "0.20 in December (lowest Etsy allows), 2.99 from January",
+   "images": "tools/src/seasonal/",
+   "active_through": "2026-12-31",
+   "boards": [
+    "Cleaning Business Forms & Templates",
+    "Lawn Care Business Templates",
+    "Service Business Organization"
+   ]
+  }
  }
 }

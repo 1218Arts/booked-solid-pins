@@ -32,6 +32,12 @@ Brand: navy #20365D / #122647, gold #D2AE66 / #9A7A35, cream #F7F3EC, Fraunces +
 - Link product, kit and tip pins to `https://www.etsy.com/listing/<id>` from the catalog (kit pins to the kit); inspiration pins link to the shop home page.
 - Alt text describes the image.
 
+## December 2026 promo: Client Thank-You Card Set (catalog `seasonal.thank-you-set`)
+- Runs Dec 1-31, 2026. Before scheduling, WebFetch `https://www.etsy.com/listing/4629077509`; if it is not a live listing yet, skip these pins and mention it in the summary.
+- 4-5 pins a week in place of some product pins: product-style pins using the card images in `tools/src/seasonal/` (card1 holiday thank-you, card2 year-end note, card3 rebook card), plus one tip pin on thanking and rebooking clients at year end.
+- Angle: year-end client thank-yous and rebooking for January. Say "December gift price" or "lowest price all December" at most; never "free", never state the price in the image.
+- Boards: Cleaning Business Forms & Templates, Lawn Care Business Templates, Service Business Organization. Schedule nothing for it after Dec 31.
+
 ## Checks before scheduling
 1. Look at a contact sheet of the week's renders: no overflow, overlap or wrong trade images.
 2. Commit + push images to `pins`, then confirm each raw URL returns 200 (`raw_base` + path).
